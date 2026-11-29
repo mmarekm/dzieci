@@ -239,6 +239,11 @@
 		"20": "Zaraz potem zaczął nauczać w synagogach, że Jezus jest Synem Bożym.",
 		"21": "Wszyscy, którzy go słuchali, byli tym zaskoczeni i pytali: „Czyż nie jest to ten sam człowiek, który w Jeruzalem prześladował wyznawców Jezusa? Czyż nie przybył także tutaj po to, aby ich uwięzić i zaprowadzić przed wyższych kapłanów?”.",
 		"22": "A Szaweł coraz bardziej się umacniał i wywoływał zamieszanie wśród Żydów mieszkających w Damaszku, dowodząc, że Jezus jest Chrystusem.",
+		"26": "Kiedy przybył do Jeruzalem, chciał przyłączyć się do uczniów. Ale wszyscy się go bali, gdyż nie wierzyli, że naprawdę został uczniem.",
+		"27": "Dopiero Barnaba przyjął go i zaprowadził do apostołów. Opowiedział im, jak w czasie podróży ujrzał Pana i co mu powiedział. A także o tym, jak w Damaszku z wielką odwagą nauczał w imię Jezusa.",
+		"28": "Od tej chwili przebywał z nimi w Jeruzalem i śmiało przemawiał w imię Pana.",
+		"29": "Nauczał i rozprawiał też z hellenistami, którzy jednak usiłowali go zgładzić.",
+		"30": "Lecz gdy bracia dowiedzieli się o tym, odprowadzili go do Cezarei i wysłali do Tarsu.",
 		"31": "A Kościół cieszył się pokojem w całej Judei, Galilei i Samarii. Rozwijał się i wzrastał w bojaźni Pańskiej. I wzmacniał się pociechą Ducha Świętego.",
 		"32": "Piotr odwiedzał wszystkich. Przyszedł też do świętych mieszkających w Liddzie.",
 		"33": "Spotkał tam człowieka o imieniu Eneasz, który był sparaliżowany i od ośmiu lat nie wstawał z łóżka.",
@@ -301,12 +306,16 @@
 		"8": "Anioł powiedział: „Ubierz się i nałóż sandały”. I zrobił tak. Wtedy anioł rozkazał: „Narzuć na siebie płaszcz i chodź za mną!”.",
 		"9": "A on poszedł za nim. Wciąż nie wiedział, że to, co czyni anioł, dzieje się naprawdę, bo wydawało mu się jednak, że śni.",
 		"10": "Minęli pierwszą i drugą straż i doszli do żelaznej bramy prowadzącej do miasta, a ona sama otworzyła się przed nimi. Wyszli na zewnątrz i przeszli jedną ulicę. Wtedy anioł zniknął.",
-		"11": "Piotr oprzytomniał i powiedział: „Teraz wiem, że Pan rzeczywiście posłał anioła i wyrwał mnie z ręki Heroda i z tego wszystkiego, co zamierzali Żydzi”."
+		"11": "Piotr oprzytomniał i powiedział: „Teraz wiem, że Pan rzeczywiście posłał anioła i wyrwał mnie z ręki Heroda i z tego wszystkiego, co zamierzali Żydzi”.",
+		"24": "A słowo Boże rozszerzało się coraz bardziej.",
+		"25": "Gdy Barnaba i Szaweł wypełnili swoje zadanie, powrócili z Jeruzalem, zabierając ze sobą Jana zwanego Markiem."
 	},
 	"13": {
 		"1": "W Kościele antiocheńskim działali następujący prorocy i nauczyciele: Barnaba, Szymon, zwany Czarnym, Lucjusz Cyrenejczyk, Manaen, który wychowywał się razem z tetrarchą Herodem, i Szaweł.",
 		"2": "Gdy odprawiali nabożeństwo ku czci Pana i pościli, Duch Święty rozkazał: „Wyznaczcie Mi Barnabę i Szawła do pracy, do której ich powołałem”.",
 		"3": "Wtedy po poście i modlitwie nałożyli na nich ręce i wyprawili ich.",
+		"4": "A oni wysłani przez Ducha Świętego udali się do Seleucji. Stąd odpłynęli statkiem na Cypr.",
+		"5a": "Przybyli do Salaminy i głosili słowo Boże w synagogach żydowskich.",
 		"13": "Paweł i jego towarzysze odpłynęli z Pafos i przybyli do Perge w Pamfilii. Jan jednak odłączył się od nich i powrócił do Jerozolimy.",
 		"14": "Oni zaś wyruszyli z Perge i udali się do Antiochii Pizydyjskiej. W szabat weszli do synagogi i usiedli.",
 		"15": "Po odczytaniu tekstu Prawa i Proroków, przełożeni synagogi poprosili ich: „Bracia! Jeśli chcecie skierować jakieś krzepiące słowa do ludzi, przemówcie!”.",
@@ -327,7 +336,16 @@
 		"30": "Ale Bóg wskrzesił Go z martwych.",
 		"31": "On ukazywał się przez wiele dni tym, którzy przyszli z Nim z Galilei do Jeruzalem, a teraz są Jego świadkami wobec ludzi.",
 		"32": "My właśnie głosimy wam Ewangelię, obiecaną naszym przodkom.",
-		"33": "Bóg ją wypełnił wobec nas – ich potomków. Wskrzesił Jezusa, jak jest napisane w psalmie drugim: Ty jesteś moim Synem, Ja Ciebie dziś zrodziłem."
+		"33": "Bóg ją wypełnił wobec nas – ich potomków. Wskrzesił Jezusa, jak jest napisane w psalmie drugim: Ty jesteś moim Synem, Ja Ciebie dziś zrodziłem.",
+		"44": "W następny szabat zebrali się prawie wszyscy mieszkańcy miasta, aby słuchać słowa Pańskiego.",
+		"45": "Kiedy Żydzi zobaczyli te tłumy, ogarnęła ich zazdrość. Dlatego, złorzecząc, sprzeciwiali się temu, co mówił Paweł.",
+		"46": "Wtedy Paweł i Barnaba powiedzieli stanowczo: „Słowo Boże powinno być głoszone najpierw wam. Ale skoro je odrzucacie, sami uznajecie się za niegodnych życia wiecznego. Dlatego zwracamy się do pogan.",
+		"47": "Tak bowiem polecił nam Pan: Ustanowiłem cię światłością narodów, aby przez ciebie zbawienie dotarło aż po krańce ziemi”.",
+		"48": "Kiedy poganie to usłyszeli, ucieszyli się i dziękowali Panu za Jego słowo. Uwierzyli zaś wszyscy, których Bóg powołał do życia wiecznego.",
+		"49": "Odtąd słowo Pańskie rozszerzało się po całej tej krainie.",
+		"50": "A Żydzi podburzyli pobożne i wpływowe kobiety oraz znaczniejszych obywateli w mieście. Wzniecili nienawiść przeciw Pawłowi i Barnabie i wyrzucili ich poza swoje granice.",
+		"51": "Oni strząsnęli proch z nóg i udali się do Ikonium.",
+		"52": "A uczniów przepełniała radość i Duch Święty."
 	},
 	"14": {
 		"5": "Gdy dowiedzieli się, że poganie i Żydzi wraz ze swymi zwierzchnikami chcą ich znieważyć i ukamienować,",

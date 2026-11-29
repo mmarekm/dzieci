@@ -122,6 +122,15 @@ body {
 		font-weight: 800;
 		color: var(--kolor);
 	}
+	.zakresPrzedmiotu svg {
+		max-width: 100%; 
+		height: auto;
+		vertical-align: middle;
+	}
+.kolumny {
+	columns: 2;
+	column-gap: 6mm;
+}
 .porada {
     margin-top: 1.2mm;
     padding: 0.8mm 1.8mm;
@@ -133,6 +142,8 @@ body {
 	.porada strong {
 		color: #e65100;
 	}
+.u { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 0.15em; font-size: 0.9em; line-height: 1.2; }
+	.u > span:first-child { border-bottom: 1px solid currentColor; padding: 0 0.2em; }
 @media print {
     html, body {
         width: 100%;
