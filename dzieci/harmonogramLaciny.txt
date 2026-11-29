@@ -1,0 +1,143 @@
+## FAZA I — FUNDAMENTY
+
+| # | Temat | Co robimy |
+|---|-------|-----------|
+| **1** | **Alfabet, wymowa, akcent** | Wymowa klasyczna (c = [k], v = [u], ae = [aj]). Iloczas (ā vs. a). Akcent (penultima). Pierwsze zwroty: *Salve! Vale! Quid agis? Bene!* |
+| **2** | **Części mowy + przypadki** | 6 przypadków (Nom, Gen, Dat, Acc, Abl, Voc) i ich funkcje po polsku (Mianownik, Dopełniacz… → Kto? Kogo? Komu?…). Szyk zdania SOV. Pierwsze zdania: *Puella cantat. Puer legit.* |
+| **3** | **Rodzaje gramatyczne + temat i końcówka** | m, f, n. Jak rozpoznać rodzaj z końcówki Gen. sg. Pojęcie tematu (to, co zostaje po odcięciu końcówki). |
+| **4** | **Czasownik — wprowadzenie** | Osoba, liczba, czas, tryb, strona. Końcówki osobowe aktywne: **-ō/-m, -s, -t, -mus, -tis, -nt**. Zdania: *Ego amo. Tu amas. Nos amamus.* |
+
+---
+
+## FAZA II — DEKLINACJE
+
+| # | Temat | Co robimy |
+|---|-------|-----------|
+| **5** | **I deklinacja** (temat -ā, f.) | *puella, -ae*. Pełna odmiana sg. i pl. Zdania: *Puella rosam amat. Puellae rosas amant.* |
+| **6** | **II deklinacja** (temat -o) | m.: *dominus, -i; puer, -i; ager, -grī*. n.: *bellum, -ī*. Uwaga na -er. Zdania: *Servus dominum timet. Bella sunt mala.* |
+| **7** | **Powtórka I + II dekl. & przymiotnik I/II** | Przymiotniki typu *bonus, -a, -um* i *pulcher, -chra, -chrum*. **Zgoda przymiotnika z rzeczownikiem** (rodzaj, liczba, przypadek!). *Puella pulchra rosam bonam amat.* |
+| **8** | **III deklinacja — temat spółgłoskowy** | m./f.: *consul, -is; miles, -itis; rex, regis*. n.: *nomen, -inis; corpus, -oris*. Klucz: **temat ≠ nominatyw!** Uczymy się Gen. sg. ze słownika. |
+| **9** | **III deklinacja — temat samogłoskowy (i-stems)** | *civis, -is; mare, -is; animal, -alis*. Reguły rozpoznawania i-stems (parisyllaba, -s po spółgłosce, n. na -e/-al/-ar). Różnica w Abl. sg. (-ī) i Gen. pl. (-ium). |
+| **10** | **Powtórka I–III dekl. & przymiotnik III dekl.** | *fortis, -e; acer, acris, acre*. Ćwiczenia mieszane: podaj przypadek, liczbę, deklinację. Zdania z przymiotnikami III dekl. |
+| **11** | **IV deklinacja** | m.: *exercitus, -ūs; senatus, -ūs*. n.: *cornū, -ūs*. Uwaga na Dat./Abl. pl. (-ibus). **V deklinacja**: *rēs, reī (f.); diēs, diēī (m./f.)*. |
+| **12** | **Wielka powtórka 5 deklinacji** | Tabela porównawcza wszystkich końcówek. Ćwiczenia: rozpoznaj deklinację, przypadek, liczbę. Gra: „Jaki to casus?" |
+| **13** | **Przyimki (praepositiones)** | Z Acc.: *ad, in (do), per, ante, post, sub (pod), super (nad)*. Z Abl.: *cum, ex/ē, dē, prō, sine, in (w), sub (pod), super (nad)*. Ćwiczenia z przyimkami + rzeczowniki wszystkich deklinacji. |
+
+---
+
+## FAZA III — ZAIMKI I PRZYSŁÓWKI
+
+| # | Temat | Co robimy |
+|---|-------|-----------|
+| **14** | **Zaimki osobowe i zwrotne** | *ego, tū, nōs, vōs*. Zwrotny: *suī, sibi, sē, sē* (3. os.). *Mē amat* (kocha mnie) vs. *Sē amat* (kocha siebie). |
+| **15** | **Zaimki wskazujące** | *hic, haec, hoc* (ten tutaj); *ille, illa, illud* (tamten); *iste, ista, istud* (ten twój). Odmiana (uwaga na -īus w Gen., -ī w Dat.). |
+| **16** | **Zaimek względny** | *quī, quae, quod*. Odmiana. **Zdania względne**: *Puer, quī legit, doctus est.* (Chłopiec, który czyta, jest uczony.) |
+| **17** | **Zaimki nieokreślone i pytające** | *quis, quid* (kto, co); *aliquis* (ktoś); *quīdam* (pewien); *quisque* (każdy); *uter* (który z dwojga). |
+| **18** | **Przysłówki i stopniowanie** | Tworzenie: *pulchrē, fortiter, celeriter*. Stopniowanie: *bene → melius → optimē; male → peius → pessimē*. Ćwiczenia. |
+
+---
+
+## FAZA IV — KONIUGACJE: CZASY PROSTE
+
+> 💡 Od tego momentu **każde zdanie** łączymy z deklinacjami — budujemy prawdziwe zdania!
+
+| # | Temat | Co robimy |
+|---|-------|-----------|
+| **19** | **I konjugacja (-āre) — Praesens** | *amō, amās, amat, amāmus, amātis, amant*. Temat praesens = 2. forma słownikowa minus -re. Ćwiczenia + zdania. |
+| **20** | **II konjugacja (-ēre) + III konjugacja (-ere) — Praesens** | II: *moneō, monēs, monet…* III: *regō, regis, regit…* (uwaga: temat spółgłoskowy, wstawka -i- w 2. os. sg. i 3. os. pl.!). Porównanie II vs. III (ē krótkie vs. e krótkie). |
+| **21** | **IV konjugacja (-īre) + III-io — Praesens** | IV: *audiō, audīs, audit…* III-io: *capiō, capis, capit…* (jak III, ale -iō w 1. os.). Tabela porównawcza **wszystkich 5 typów** w praesens. |
+| **22** | **Czasowniki: esse, posse, velle, nolle** | *sum, es, est, sumus, estis, sunt*. *possum, potes, potest…* (pos- + sum). *volō, nōlō*. Zdania: *Puer doctus esse vult.* |
+| **23** | **Imperfectum activi** (czas przeszły niedokonany) | Końcówka **-bā-**: *amābam, monēbam, regēbam, audiēbam, capiēbam*. „Czytałem / czytałem właśnie / miałem zwyczaj czytać." Ćwiczenia. |
+| **24** | **Futurum I activi** (czas przyszły) | I/II: **-bō, -bis, -bit…** (*amābō, monēbō*). III/IV: **-am, -ēs, -et…** (*regam, audiam*). Ćwiczenia. |
+| **25** | **Powtórka: Praesens, Imperfectum, Futurum I** | Wszystkie konjugacje. Ćwiczenia mieszane — podaj czas i formę. Tłumaczenie krótkich zdań. |
+| **26** | **Perfectum activi** (czas przeszły dokonany) | Temat perfectum = **3. forma ze słownika** (amō, amāvī, amātum → amāv-). Końcówki: **-ī, -istī, -it, -imus, -istis, -ērunt**. *Amāvī, monuī, rēxī, audīvī, cēpī*. Ćwiczenia. |
+| **27** | **Plusquamperfectum + Futurum II (exactum) activi** | Plusq.: *amāveram* (-eram, -erās…). Fut. II: *amāverō* (-erō, -eris…). Ćwiczenia. **Wielka tabela 6 czasów activi** — powtórka całości. |
+
+---
+
+## FAZA V — STRONA BIERNA
+
+| # | Temat | Co robimy |
+|---|-------|-----------|
+| **28** | **Praesens passivi** | Końcówki pasywne: **-r, -ris, -tur, -mur, -minī, -ntur**. *Amor, amāris, amātur…* (wszystkie konjugacje). *A puerō amātur.* |
+| **29** | **Imperfectum + Futurum I passivi** | *Amābar, amābāris…* / *Amābor, amāberis…* Ćwiczenia. |
+| **30** | **Perfectum passivi** (czasy perfecti w biernym) | **Forma opisowa: PPP + esse**. *Amātus sum* (perf.), *amātus eram* (plusq.), *amātus erō* (fut. II). Uwaga na zgodę PPP z podmiotem! |
+| **31** | **Participium perfecti passivi (PPP)** | 4. forma słownikowa: *amātus, -a, -um*. Odmiana jak przymiotnik I/II. To fundament czasów złożonych i konstrukcji składniowych. Ćwiczenia. |
+| **32** | **Czasowniki deponencyjne** | Formy bierne, znaczenie czynne! *loquor, sequor, morior, patior, proficīscor*. Odmiana w praesens. *Sequor ducem.* |
+| **33** | **Półdeponenty + powtórka passivi** | *audeō → ausus sum; gaudeō → gāvīsus sum; soleō → solitus sum*. Wielka powtórka strony biernej. |
+
+---
+
+## FAZA VI — TRYBY
+
+| # | Temat | Co robimy |
+|---|-------|-----------|
+| **34** | **Imperativus** | Praesens: *amā! amāte! monē! monēte! rege! regite! audī! audīte!* Wyjątki: **dīc, dūc, fac, fer**. Ćwiczenia. |
+| **35** | **Coniunctivus praesentis** | I konj.: **-e-** (*amem, amēs, amet…*). II–IV konj.: **-a-** (*moneam, regam, audiam…*). Zapamiętaj: **I konj. ma „e", reszta „a"**. |
+| **36** | **Coniunctivus imperfecti** | Temat praesens + **-rē-** + końcówki: *amārem, monērem, regerem, audīrem*. Najłatwiejszy koniunktyw! |
+| **37** | **Coniunctivus perfecti + plusquamperfecti** | Perf.: *amāverim, amāverīs…* (jak fut. II ind., ale 1. os. -erim). Plusq.: *amāvissem, amāvissēs…* (jak plusq. ind. + -sse-). |
+| **38** | **Coniunctivus passivi** (wszystkie czasy) | *Amer, amārer, amātus sim, amātus essem*. Ćwiczenia. |
+| **39** | **Koniunktyw w zdaniach niezależnych** | **Hortativus** (*Eāmus!* — chodźmy!), **iussivus** (*Ne abeās!*), **optativus** (*Utinam veniat!*), **dubitativus** (*Quid faciam?*), **potentialis** (*Credās.* — mógłbyś uwierzyć). |
+| **40** | **Koniunktyw w zdaniach zależnych — wprowadzenie** | Zdania celowe (*ut/nē + coni.*), zdania skutkowe (*ut + coni.*). Pierwsze ćwiczenia z tłumaczeniem. |
+
+---
+
+## FAZA VII — PARTICIPIA I FORMY NOMINALNE
+
+| # | Temat | Co robimy |
+|---|-------|-----------|
+| **41** | **Participium praesentis activi (PPA)** | *amāns, amantis* (III dekl.). „Kochający / kochając". *Puer lēgēns* = chłopiec czytający. Odmiana, użycie. |
+| **42** | **Participium futuri activi (PFA)** | *amātūrus, -a, -um* (I/II dekl.). Od tematu supinum. „Mający kochać / zamierzający". *Mīlitēs pugnātūrī sunt.* |
+| **43** | **Participium futuri passivi = Gerundivum (PFP)** | *amandus, -a, -um*. Znaczenie **powinności**: *Liber lēgendus est* = Książka powinna być przeczytana. |
+| **44** | **Gerundium** | Odmiana tylko w sg. (rodz. nijaki): *amandī, amandō, amandum, amandō*. *Ars amandī* (sztuka kochania), *ad lēgendum* (do czytania). |
+| **45** | **Supinum** | *amātum* (cel z czas. ruchu: *vēnit spectātum* = przyszedł oglądać), *amātū* (z przymiotnikami: *mīrābile dictū* = dziwne do powiedzenia). |
+| **46** | **Powtórka wszystkich form participialnych i nominalnych** | Tabela: PPA, PPP, PFA, PFP, gerundium, supinum. Ćwiczenia rozpoznawania form w zdaniach. |
+
+---
+
+## FAZA VIII — SKŁADNIA ZDAŃ ZŁOŻONYCH
+
+| # | Temat | Co robimy |
+|---|-------|-----------|
+| **47** | **Accusativus cum Infinitivo (AcI) — część I** | Konstrukcja: czasownik mówienia/myślenia + Acc. podmiotu + Inf. orzeczenia. *Dīcō puerum lēgere* = Mówię, że chłopiec czyta. Inf. praes. (jednoczesność). |
+| **48** | **AcI — część II** | Inf. perfecti (uprzedniość): *Dīcō puerum lēgisse* = …że chłopiec przeczytał. Inf. futuri (następczość): *Dīcō puerum lēctūrum esse*. AcI w stronie biernej. Ćwiczenia z tekstami. |
+| **49** | **Nominativus cum Infinitivo (NcI)** | *Dīcitur venīre* = Mówi się, że przychodzi. Czasowniki pasywne: *dīcitur, fertur, putātur, vidētur*. Porównanie AcI ↔ NcI. |
+| **50** | **Ablativus absolutus** | *Urbe captā, mīlitēs discessērunt* = Po zdobyciu miasta żołnierze odeszli. Z PPP (bierny, uprzedniość) i z PPA (czynny, jednoczesność). Ćwiczenia — tłumaczenie na różne sposoby po polsku. |
+| **51** | **Zdania celowe (finales)** | *ut + coni.* (cel pozytywny), *nē + coni.* (cel negatywny). *Vēnit ut vidēret.* **Consecutio temporum** (sekwencja czasów): czas główny teraźniejszy → coni. praes./perf.; czas główny przeszły → coni. impf./plusq. |
+| **52** | **Zdania skutkowe (consecutivae)** | *ut + coni.* po *tam, ita, sīc, tantus, tālis*. *Tam fortis est ut omnēs eum laudent.* Ćwiczenia. |
+| **53** | **Zdania warunkowe (condicionales)** | **Realny**: *sī + ind.* (*Sī adest, laetus sum*). **Potencjalny**: *sī + coni. praes./perf.* **Irrealny**: *sī + coni. impf./plusq.* (*Sī adesset, laetus essem*). |
+| **54** | **Zdania czasowe** | *cum + ind.* (gdy — czysto czasowe), *cum + coni.* (gdy — okolicznościowe/przyczynowe). *Antequam/priusquam, dum, dōnec, postquam*. |
+| **55** | **Zdania przyzwalające i przyczynowe** | *Quamquam + ind.* (chociaż), *quamvīs + coni.* (chociażby), *cum causāle* (skoro). Ćwiczenia. |
+
+---
+
+## FAZA IX — ZAAWANSOWANA SKŁADNIA I LEKTURA
+
+| # | Temat | Co robimy |
+|---|-------|-----------|
+| **56** | **Oratio obliqua** (mowa zależna) | Zdania główne → AcI, zdania podrzędne → koniunktyw. Ćwiczenia z Cezarem. |
+| **57** | **Zdania pytające zależne** | *Rogat quid faciam.* (Pyta, co robię.) Coniunctivus. Pytania podwójne: *utrum…an*. |
+| **58** | **Zdania względne z koniunktywem** | Relativum finale: *Mīsit lēgātōs quī pācem peterent* (…aby prosili o pokój). Relativum konsekwentne, przyczynowe. |
+| **59** | **Coniugatio periphrastica passiva** | *Mihi lēgendum est* = Muszę czytać (dosł. „dla mnie jest do czytania"). Dativus auctoris. Ćwiczenia. |
+| **60** | **Czasowniki nieregularne** | *ferō, tulī, lātum* (nieść); *eō, iī, itum* (iść); *fīō* (stawać się); *volō, nōlō, mālō*. Ćwiczenia. |
+| **61** | **Lektura: Cezar, De Bello Gallico** | Wybrany fragment (np. I.1 lub opis bitwy). Analiza gramatyczna: AcI, abl. abs., zdania celowe w praktyce. |
+| **62** | **Lektura: Fedrus (bajki) / Wergiliusz (fragment)** | Prosty tekst narracyjny (Fedrus) lub poetycki (Wergiliusz, Eneida I.1–11). Powtórka form w kontekście. |
+
+---
+
+## FAZA X — WIELKIE POWTÓRKI
+
+| # | Temat |
+|---|-------|
+| **63** | Wielka powtórka morfologii: 5 deklinacji + 4 konjugacje + esse/posse + deponenty |
+| **64** | Wielka powtórka składni: AcI, NcI, abl. abs., koniunktyw, zdania celowe/skutkowe/warunkowe |
+| **65** | Tłumaczenie dłuższego tekstu (Cezar / Cyceron / bajka) z pełną analizą |
+| **66** | Quiz końcowy / gra łacińska / „Certamen Latinum" 🏆 |
+
+**bajki Fedrusa** jako lekturę uzupełniającą (są krótkie i śmieszne)
+
+**Polecane materiały:**
+- *Lingua Latina per se illustrata* (Hans Ørberg) — genialna metoda naturalna, od prostych zdań do Cezara
+- *Gramatyka łacińska* J. Wikarjak — klasyczny polski podręcznik gramatyczny
+- Słownik: K. Kumaniecki, *Słownik łacińsko-polski*
+- Strona: [Latinitium.com](https://latinitium.com)
