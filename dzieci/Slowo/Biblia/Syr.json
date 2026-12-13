@@ -82,7 +82,13 @@
 		"12": "Zawarł z nimi wieczne przymierze oraz ukazał im swoje sprawiedliwe sądy.",
 		"13": "Wielkość Jego chwały ujrzały ich oczy, ich uszy słyszały potęgę Jego głosu.",
 		"14": "Rzekł im: „Strzeżcie się wszelkiej nieprawości”. Nakazał każdemu troskę o bliźniego.",
-		"15": "Ich drogi są zawsze przed Nim, nie ukryją się przed Jego oczami."
+		"15": "Ich drogi są zawsze przed Nim, nie ukryją się przed Jego oczami.",
+		"24": "Jednak nawracającym się da możliwość powrotu, chwiejącym się udzieli siły wytrwania.",
+		"25": "Powróć do Pana i odrzuć grzechy! Módl się przed Nim, a usuniesz przeszkody!",
+		"26": "Wróć do Najwyższego, odwróć się od nieprawości, gdyż On cię wyprowadzi z ciemności do światła zdrowia! Miej w wielkiej nienawiści obrzydliwość!",
+		"27": "Czy Najwyższego będzie wychwalał ktoś z krainy umarłych zamiast żyjących, którzy składają Mu dzięki?",
+		"28": "Zmarły, którego już nie ma, nie będzie dziękował, żywy i zdrowy będzie Pana wychwalał.",
+		"29": "Jakże wielkie jest miłosierdzie Pana i przebaczenie dla tych, którzy się nawracają."
 	},
 	"24": {
 		"1": "Mądrość wychwala samą siebie, chlubi się pośród swego narodu,",
@@ -115,12 +121,47 @@
 		"6": "Miej na uwadze koniec swego życia: rozkład ciała i śmierć, przestań nienawidzić i zachowuj przykazania.",
 		"7": "Pamiętaj o przykazaniach i o przymierzu Najwyższego, nie żyw nienawiści do bliźniego i przebacz urazy."
 	},
+	"35": {
+		"1": "Kto zachowuje Prawo, jakby składał liczne dary, składa ofiarę wspólnotową, kto dba o przykazania.",
+		"2": "Kto okazuje wdzięczność, składa ofiarę pokarmową, a ofiarę uwielbienia ten, kto daje jałmużnę.",
+		"3": "Cieszy Pana odwrócenie się od zła, a ofiarą przebłagalną jest porzucenie nieprawości.",
+		"4": "Nie zjawiaj się przed Panem bez niczego, wszystko to nakazane jest przykazaniem.",
+		"5": "Ofiara sprawiedliwa namaszcza ołtarz, jej woń unosi się aż przed Najwyższego.",
+		"6": "Ofiara człowieka sprawiedliwego zostanie przyjęta i pamięć o niej nie zaginie.",
+		"7": "Uwielbiaj Pana z hojnością i nie skąp ofiar, które Mu składasz.",
+		"8": "Niech twoja twarz zawsze będzie pogodna, z radością składaj dziesięcinę.",
+		"9": "Ofiaruj Najwyższemu według daru, którego On ci udzielił, oddaj Mu hojnie, stosownie do swych możliwości.",
+		"10": "Pan bowiem jest tym, który wynagradza, zwróci tobie siedmiokrotnie.",
+		"11": "Nie staraj się Go przekupić, nie przyjmie daru, nie pokładaj nadziei w niesprawiedliwej ofierze,",
+		"12": "bo Pan jest jedynym sędzią i nie ma On względu na osobę."
+	},
+	"36": {
+		"1": "Zmiłuj się nad nami, Panie i Boże wszechrzeczy, i ześlij bojaźń przed Tobą na wszystkie narody.",
+		"4": "Niech Cię poznają, tak jak my poznaliśmy, że nie ma Boga prócz Ciebie, Panie.",
+		"5a": "Odnów znaki i ukaż cuda,",
+		"10": "Zgromadź wszystkie plemiona Jakuba, weź je w dziedzictwo, jak było na początku.",
+		"11": "Oszczędź, Panie, naród nazwany Twoim imieniem, Izrael, którego nazwałeś pierworodnym.",
+		"12": "Miej miłosierdzie nad miastem Twojej świętości, nad Jeruzalem, miejscem Twego zamieszkania.",
+		"13": "Wypełnij Syjon hymnami pochwalnymi i świątynię Twoją chwałą.",
+		"14": "Daj świadectwo o swoich pierwszych dziełach, wzbudź proroctwa głoszone w Twoje imię.",
+		"15": "Daj nagrodę tym, którzy są Tobie posłuszni, i Twoi prorocy niech będą wiarygodni.",
+		"16": "Wysłuchaj Panie, modlitwy sług Twoich, przez życzliwość dla Twego narodu.",
+		"17": "Niech poznają wszyscy na tej ziemi, że Ty jesteś Panem i Bogiem na wieki."
+	},
 	"39": {
 		"6": "Jeżeli Pan Najwyższy zechce, napełni go duchem roztropności, on zaś wypowie słowa mądrości, w modlitwie dziękując Panu.",
 		"7": "Sam pokieruje się radą i wiedzą, będzie rozważał ukryte tajemnice.",
 		"8": "Wyjawi on swoje wykształcenie i wychowanie, będzie się chlubił Prawem przymierza Pana.",
 		"9": "Jego mądrość wielu będzie wychwalać, nie zostanie zapomniany na wieki. Pamięć o nim nie zginie, a jego imię będzie żywe po wszystkie pokolenia.",
 		"10": "Jego mądrość będą sławiły narody i będą go chwalić na zgromadzeniu."
+	},
+	"44": {
+		"1": "Wychwalajmy sławnych ludzi i naszych przodków w kolejności ich pokoleń.",
+		"9": "Są i tacy, o których nie ma wspomnienia, zginęli, jakby nie istnieli, stali się jak ci, co nie byli zrodzeni, a razem z nimi ich potomstwo.",
+		"10": "Inaczej stało się z ludźmi miłosiernymi, których sprawiedliwe dzieła nie zostały zapomniane.",
+		"11": "Z ich potomstwem pozostaje dobre dziedzictwo dla ich wnuków.",
+		"12": "Ich potomstwo jest wierne przymierzom i dzięki niemu także ich dzieci.",
+		"13": "Potomstwo to przetrwa na wieki i jego chwała nie zostanie wymazana."
 	},
 	"48": {
 		"1": "I powstał Eliasz, prorok podobny do ognia, a jego słowo paliło jak płomień.",
@@ -139,6 +180,7 @@
 		"14": "Za życia dokonał cudów i po śmierci jego dzieła były niezwykłe."
 	},
 	"51": {
+		"12": "dlatego będę Ci dziękował i Tobie śpiewał, i błogosławił imię Pana.",
 		"13": "Gdy jeszcze byłem młody, zanim udałem się w podróż, otwarcie szukałem mądrości w modlitwie.",
 		"14": "Przed świątynią o nią błagałem i aż do końca będę jej szukał.",
 		"15": "Rozkwitła jak dojrzałe winogrona i ucieszyło się nią moje serce. Moje nogi weszły na prostą drogę, postępuję za nią od mojej młodości.",
@@ -146,6 +188,7 @@
 		"17": "Uczyniłem w niej postępy, będę chwalił Tego, kto dał mi mądrość.",
 		"18": "Postanowiłem ją wypełniać, szukałem dobra i nie zostałem zawstydzony.",
 		"19": "Z całych sił walczyłem o nią, byłem dokładny w wypełnianiu Prawa. Ręce moje wznosiłem ku wysokościom i płakałem nad moją niewiedzą.",
-		"20": "Skłoniłem się ku mądrości i w czystości ją odnalazłem. Od początku zdobyłem przy niej rozsądek i z tego powodu nie zostanę opuszczony."
+		"20": "Skłoniłem się ku mądrości i w czystości ją odnalazłem. Od początku zdobyłem przy niej rozsądek i z tego powodu nie zostanę opuszczony.",
+		"20a": "Skłoniłem się ku mądrości i w czystości ją odnalazłem."
 	}
 }
