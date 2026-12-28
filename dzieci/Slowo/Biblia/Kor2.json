@@ -75,12 +75,60 @@
 		"9": "za nieznanych, a jednak znani; za umierających, a jednak żyjący; jako karani, a jednak nie uśmiercani;",
 		"10": "jako zasmucani, ale zawsze radośni; jako ubodzy, a wzbogacający wielu; jako nieposiadający niczego, a posiadający wszystko."
 	},
+	"8": {
+		"1": "Bracia! Pragniemy, byście wiedzieli o łasce Boga udzielonej Kościołom Macedonii.",
+		"2": "Chociaż zostali doświadczeni przez wielkie utrapienie, ich ogromna radość i skrajne ubóstwo zaobfitowały bogactwem szczodrości.",
+		"3": "Na miarę swoich możliwości, a nawet – o czym mogę zaświadczyć – ponad swoje możliwości, sami",
+		"4": "prosili nas usilnie o łaskę współuczestnictwa w posłudze na rzecz świętych.",
+		"5": "Uczynili nie tylko to, czego się spodziewaliśmy, ale zgodnie z wolą Bożą samych siebie ofiarowali najpierw Panu, a potem i nam.",
+		"6": "Poprosiliśmy więc Tytusa, aby on, który rozpoczął wśród was to dzieło łaski, doprowadził je do końca.",
+		"7": "Jak obfitujecie we wszystko: w wiarę, słowo, poznanie, gorliwość i miłość, której nauczyliście się od nas, obyście także w tę łaskę obfitowali!",
+		"8": "Mówiąc o tym, nie nakazuję wam niczego, ale wskazuję na gorliwość innych, aby poddać próbie szczerość waszej miłości.",
+		"9": "Znacie przecież łaskę naszego Pana Jezusa Chrystusa: On, będąc bogaty, dla was stał się ubogi, abyście wy wzbogacili się Jego ubóstwem."
+	},
 	"9": {
 		"6": "Pamiętajcie o tym, że kto skąpo sieje, ten i skąpe zbierze plony, a kto hojnie sieje, ten zbierze plony obfite.",
 		"7": "Niech każdy postąpi zgodnie z tym, co postanowił w sercu. Niech nie postępuje ze smutkiem ani pod przymusem, bo Bóg miłuje radosnego dawcę.",
 		"8": "Bóg ma moc obdarzyć was obficie wszelką łaską, abyście zawsze mieli wszystkiego pod dostatkiem i byli bogaci we wszelkie dobre uczynki.",
 		"9": "Tak jak jest napisane: Rozdzielił dary, obdarzył ubogich, Jego sprawiedliwość trwa na wieki.",
-		"10": "Ten, który daje nasienie siewcy i chleb spożywającemu, dostarczy wam ziarna, rozmnoży je i zwiększy plon waszej sprawiedliwości."
+		"10": "Ten, który daje nasienie siewcy i chleb spożywającemu, dostarczy wam ziarna, rozmnoży je i zwiększy plon waszej sprawiedliwości.",
+		"11": "Wzbogaceni we wszystko, będziecie mogli wykazać się wszelkiego rodzaju szczodrością, która przyczyni się przez nas do dziękowania Bogu,"
+	},
+	"11": {
+		"1": "Obyście znieśli nieco szaleństwa z mojej strony! Zresztą znosicie mnie,",
+		"2": "bo zabiegam o was z Bożą zazdrością. Zaślubiłem was jednemu mężowi, aby was przedstawić Chrystusowi jako nieskazitelną dziewicę.",
+		"3": "Lękam się jednak, aby jak wąż przewrotnie zwiódł Ewę, tak i wasze myśli nie zostały zmącone i oddalone od prostoty i nieskazitelności względem Chrystusa.",
+		"4": "Chętnie bowiem przyjmujecie kogoś, kto przychodzi i głosi wam innego Jezusa niż tego, którego wam głosiliśmy; bierzecie też innego ducha niż tego, którego już wzięliście, i ewangelię inną niż ta, którą już przyjęliście.",
+		"5": "Uważam, że nie jestem gorszy od tych nadzwyczajnych apostołów.",
+		"6": "Może i jestem nieporadny w sztuce mówienia, ale nie brakuje mi wiedzy. Czyż nie ukazałem wam tego pod każdym względem i we wszystkim?",
+		"7": "Czy popełniłem grzech przez to, że aby was wywyższyć, uniżyłem samego siebie i za darmo głosiłem wam Ewangelię Bożą?",
+		"8": "Ograbiłem inne Kościoły, pobierając od nich zapłatę za posługę dla was,",
+		"9": "i kiedy będąc wśród was, znalazłem się w potrzebie, nie byłem utrzymywany przez nikogo z was, gdyż bracia, którzy przybyli z Macedonii, zaradzili mojemu niedostatkowi. Zależało mi bowiem na tym, aby w niczym nie być dla was ciężarem, i nadal mi zależy.",
+		"10": "Odwołuję się do prawdy Chrystusa, która jest we mnie, że w granicach Achai nikt nie pozbawi mnie tej chluby.",
+		"11": "Dlaczego? Czy dlatego, że was nie miłuję? Bóg to wie.",
+		"18": "Skoro wielu chlubi się czysto po ludzku, ja również będę się tak chlubił.",
+		"21b": "Jeśli ktoś zdobywa się na odwagę – mówię to w szaleństwie – to ja także się odważam.",
+		"22": "Są Hebrajczykami? Ja także. Są Izraelitami? Ja także. Są potomstwem Abrahama? Ja także.",
+		"23": "Są sługami Chrystusa? Mówię to, tracąc rozsądek – ja tym bardziej! Więcej doświadczyłem trudu, częściej byłem więziony, bez porównania częściej karany chłostą. Wiele razy groziła mi śmierć.",
+		"24": "Żydzi pięciokrotnie wymierzyli mi czterdzieści razów bez jednego.",
+		"25": "Trzy razy byłem bity rózgami, raz kamienowany, trzykrotnie przeżyłem rozbicie statku, całą dobę zmagałem się z falami morza.",
+		"26": "W licznych podróżach, w niebezpieczeństwach na rzekach, w niebezpieczeństwach od rozbójników, w niebezpieczeństwach od rodaków, w niebezpieczeństwach od pogan, w niebezpieczeństwach w mieście, w niebezpieczeństwach na pustkowiu, w niebezpieczeństwach na morzu, w niebezpieczeństwach ze strony fałszywych braci.",
+		"27": "W trudzie i znoju. Często pozbawiony byłem snu, doświadczałem głodu i pragnienia, często brakowało mi pożywienia, cierpiałem chłód i nie miałem w co się ubrać.",
+		"28": "Pomijając wszystkie inne sprawy, moim codziennym trudem jest troska o wszystkie Kościoły.",
+		"29": "Bo jeśli ktoś jest słaby, czy ja nie staję się słaby? I jeśli ktoś upada, czy ja nie przeżywam męki?",
+		"30": "Jeśli już muszę się chlubić, to będę się chlubił tym, co ukazuje moją słabość."
+	},
+	"12": {
+		"1": "Jeśli już muszę się chlubić, chociaż nie przynosi to żadnej korzyści, przejdę do widzeń i objawień Pana.",
+		"2": "Znam człowieka zjednoczonego z Chrystusem, który przed czternastu laty – nie wiem, czy w ciele, nie wiem też, czy poza ciałem, Bóg to wie – został porwany aż do trzeciego nieba.",
+		"3": "I wiem, że człowiek ten – nie wiem, czy w ciele, czy też bez ciała, Bóg to wie –",
+		"4": "został porwany do raju i usłyszał niewyrażalne słowa, których człowiekowi nie wolno wymawiać.",
+		"5": "Będę się chlubił tym człowiekiem, ale nie samym sobą – chyba że moimi słabościami.",
+		"6": "Jeśli więc chciałbym się chlubić, nie byłbym szaleńcem, bo mówiłbym prawdę. Powstrzymuję się jednak, bo ktoś mógłby oceniać mnie ponad to, co może u mnie dostrzec lub ode mnie usłyszeć",
+		"7": "na podstawie ogromu objawień. Dlatego, abym nie unosił się pychą, w moim ciele doświadczam słabości. Została mi ona dana jako wysłannik szatana, który mnie policzkuje, abym nie unosił się pychą.",
+		"8": "Dlatego trzykrotnie zwróciłem się do Pana z prośbą, aby oddalił ją ode mnie.",
+		"9": "Pan jednak mi odpowiedział: „Wystarczy ci mojej łaski. Moc bowiem doskonali się w słabości”. Wolę więc chlubić się raczej moimi słabościami, aby zstąpiła na mnie moc Chrystusa.",
+		"10": "Dlatego ze względu na Chrystusa raduję się z moich słabości, zniewag, niedostatków, prześladowań i ucisków. Kiedy bowiem jestem słaby, wtedy jestem mocny."
 	},
 	"13": {
 		"11": "W końcu, bracia, radujcie się, dążcie do doskonałości, pocieszajcie się, bądźcie jednomyślni, zachowujcie pokój, a Bóg miłości i pokoju będzie z wami.",
