@@ -1,5 +1,10 @@
 {
-    "2": {
+    "1": {
+		"13": "gdyż Bóg nie jest sprawcą śmierci, nie ma upodobania w zagładzie żyjących.",
+		"14": "Uczynił wszystko, aby istniało, wszystkie stworzenia na ziemi są potrzebne, nie ma w nich zabójczego jadu, a otchłań śmierci nie panuje nad światem.",
+		"15": "Prawość jest nieśmiertelna!"
+	},
+	"2": {
 		"1a": "Oto ich bezsensowne rozumowanie: „",
 		"12": "Podstępem pozbądźmy się uczciwego, bo nam przeszkadza, utrudnia nam życie, zarzuca niewierność względem Prawa, wypomina nam złe wychowanie.",
 		"13": "Chwali się znajomością Boga, twierdzi, że jest synem Pana,",
@@ -11,7 +16,9 @@
 		"19": "Wypróbujmy go zniewagami i poddajmy torturom, by się przekonać o jego męstwie, wybadajmy jego cierpliwość.",
 		"20": "Skażmy go na śmierć haniebną, bo jak sam zapewnia, będzie ocalony”.",
 		"21": "Tak sobie myślą, lecz sami się zwodzą, zaślepiła ich własna podłość.",
-		"22": "Nie mają pojęcia o tajemnicach Boga, nie spodziewają się nagrody za pobożność, nie obchodzi ich zapłata za nienaganne życie."
+		"22": "Nie mają pojęcia o tajemnicach Boga, nie spodziewają się nagrody za pobożność, nie obchodzi ich zapłata za nienaganne życie.",
+		"23": "Przecież Bóg uczynił człowieka nieśmiertelnym, stworzył go dokładnie na swój obraz,",
+		"24": "a śmierć wdarła się na świat przez zazdrość diabła, doświadczą jej ci, którzy stoją po jego stronie."
 	},
 	"3": {
 		"1": "Życie ludzi uczciwych jest w ręku Boga, nie dosięgnie ich udręka.",
